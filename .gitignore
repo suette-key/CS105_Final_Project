@@ -1,0 +1,6 @@
+# Data & Python cache
+data/raw/*.csv
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
