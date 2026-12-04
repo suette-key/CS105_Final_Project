@@ -1,0 +1,62 @@
+{
+  "model_name": "Logistic Regression (Baseline)",
+  "source_artifact": "baseline_logistic_regression.joblib",
+  "test_samples": 46,
+  "accuracy": 0.8913,
+  "precision_macro": 0.8902,
+  "recall_macro": 0.8924,
+  "f1_macro": 0.8908,
+  "roc_auc": 0.9638,
+  "per_class": {
+    "0_no_disease": {
+      "precision": 0.9167,
+      "recall": 0.88,
+      "f1_score": 0.898,
+      "support": 25
+    },
+    "1_heart_disease": {
+      "precision": 0.8636,
+      "recall": 0.9048,
+      "f1_score": 0.8837,
+      "support": 21
+    }
+  },
+  "confusion_matrix": [
+    [
+      22,
+      3
+    ],
+    [
+      2,
+      19
+    ]
+  ],
+  "error_analysis": {
+    "total_misclassified": 5,
+    "false_positives": 3,
+    "false_negatives": 2
+  },
+  "importance_method": "Absolute Logistic Regression Coefficients",
+  "top_5_features": {
+    "ca": 2.6912,
+    "cp": 2.3456,
+    "thal": 1.5173,
+    "sex": 1.3259,
+    "slope": 0.8378
+  },
+  "shap_mean_abs": {
+    "ca": 0.8797,
+    "cp": 0.8073,
+    "sex": 0.6318,
+    "thal": 0.6152,
+    "slope": 0.3805,
+    "thalach": 0.2826,
+    "exang": 0.273,
+    "trestbps": 0.1921,
+    "restecg": 0.1827,
+    "fbs": 0.13,
+    "age": 0.106,
+    "chol": 0.1034,
+    "oldpeak": 0.0865
+  }
+}
