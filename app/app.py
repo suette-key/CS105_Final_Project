@@ -8,6 +8,9 @@ from __future__ import annotations
 
 from pathlib import Path
 import sys
+from pathlib import Path
+import sys
+import traceback
 
 import matplotlib.pyplot as plt
 import pandas as pd
@@ -376,7 +379,9 @@ def main() -> None:
 
     try:
         model = get_model()
-    except Exception:
+    except Exception as e:
+        print("MODEL LOAD ERROR:", repr(e))
+        traceback.print_exc()
         st.error(
             "The trained prediction model could not be loaded. "
             "Ensure `models/final_model.joblib` exists by running `notebooks/03_Evaluation.ipynb`."
